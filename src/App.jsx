@@ -71,7 +71,7 @@ const papers = [
     method: "文献研究 + 理论分析",
     keywords: ["人工智能", "技术底座", "资源组织", "连接机制", "治理规则"],
     summary:
-      "文章首先厘清“平台化”是什么，即不是技术叠加而是组织方式变革，然后从技术底座、资源组织、连接机制、治理规则四个维度拆解平台化的结构，接着分析AI在供给侧、匹配侧、价值侧三个层面推动平台化，再揭示平台化的内在逻辑，包括平台先行、枢纽聚合、智能协同三个阶段，最后提出四条实现路径，包括数字基建、数字资源、连接机制、平台治理。",
+      "文章首先厘清“平台化”是什么，然后从技术底座、资源组织、连接机制、治理规则四个维度拆解平台化的结构，接着分析AI在供给侧、匹配侧、价值侧三个层面推动平台化，再揭示平台化的内在逻辑，包括平台先行、枢纽聚合、智能协同三个阶段，最后提出四条实现路径，包括数字基建、数字资源、连接机制、平台治理。",
     structure: [
       ["什么是平台化？", "概念界定：平台化区别于数字化和智能化，重点是组织方式变革。"],
       ["结构维度", "技术底座、资源组织、连接机制、治理规则共同构成平台化价值结构。"],
@@ -105,6 +105,7 @@ const papers = [
     soft: "bg-blue-50",
     border: "border-blue-200",
     oneLine: "亚马逊通过算法、数据和生态闭环，把书籍与阅读转化为数据资产。",
+    conclusion: "平台化使书籍从文化产品转变为兼具经济商品和数据资源双重属性的战略资产。",
     object: "亚马逊出版生态系统中的文化生产重组",
     method: "案例分析 + 理论分析 + 比较分析",
     keywords: ["平台资本主义", "数字圈地", "平台监控", "市场捕获", "数据资产"],
@@ -425,7 +426,7 @@ export default function LiteratureReviewDashboard() {
                 </div>
 
                 <div className="mt-6 grid gap-4 md:grid-cols-2">
-                  <InfoCard title="研究对象" text={selected.object} icon={FileText} />
+                  <InfoCard title="研究重点" text={selected.object} icon={FileText} />
                   <InfoCard title="研究方法" text={selected.method} icon={Search} />
                 </div>
 
@@ -497,7 +498,7 @@ export default function LiteratureReviewDashboard() {
                   <div className="border-t border-neutral-200 p-4 font-black">{paper.shortTitle}</div>
                   <div className="border-t border-neutral-200 p-4 text-neutral-700">{paper.object}</div>
                   <div className="border-t border-neutral-200 p-4 text-neutral-700">{paper.method}</div>
-                  <div className="border-t border-neutral-200 p-4 text-neutral-700">{paper.oneLine}</div>
+                  <div className="border-t border-neutral-200 p-4 text-neutral-700">{paper.conclusion || paper.oneLine}</div>
                 </div>
               ))}
             </div>
@@ -506,7 +507,7 @@ export default function LiteratureReviewDashboard() {
 
         <section className="mt-8 grid gap-6 lg:grid-cols-[1fr_0.9fr]">
           <div className="rounded-[2rem] border-2 border-neutral-900 bg-[#fffaf1] p-6 shadow-[6px_6px_0_#111]">
-            <h2 className="text-4xl font-black">综合综述逻辑</h2>
+            <h2 className="text-4xl font-black">总结</h2>
             <p className="mt-2 text-neutral-600">把六篇论文按“机制—权力—治理—转型”重新组织。</p>
             <div className="mt-6 space-y-4">
               {synthesis.map((item, index) => (
