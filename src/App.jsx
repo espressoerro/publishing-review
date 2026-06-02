@@ -318,10 +318,10 @@ export default function LiteratureReviewDashboard() {
           </div>
           <div className="relative max-w-4xl">
             <p className="mb-4 inline-flex items-center gap-2 rounded-full bg-orange-500 px-4 py-1.5 text-sm font-black text-white">
-              <Sparkles size={16} /> 出版平台化研究综述
+              <Sparkles size={16} /> 基于6篇主要文献
             </p>
             <h1 className="text-5xl font-black leading-tight tracking-tight lg:text-7xl">
-              六篇论文知识网页
+              出版平台化研究综述
             </h1>
           </div>
         </motion.header>
@@ -482,14 +482,14 @@ export default function LiteratureReviewDashboard() {
             <div>
               <h2 className="text-4xl font-black">六篇论文横向对比</h2>
             </div>
-            <span className="rounded-full bg-orange-100 px-4 py-2 font-black">比较维度：对象 / 方法 / 关键词 / 结论</span>
+            <span className="rounded-full bg-orange-100 px-4 py-2 font-black">比较维度：重点 / 方法 / 关键词 / 结论</span>
           </div>
 
           <div className="overflow-x-auto rounded-3xl border-2 border-neutral-900">
             <div className="min-w-[980px]">
               <div className="grid grid-cols-[1.15fr_1fr_1fr_1.35fr] bg-neutral-950 text-sm font-black text-white">
                 <div className="p-4">论文</div>
-                <div className="p-4">研究对象</div>
+                <div className="p-4">研究重点</div>
                 <div className="p-4">研究方法</div>
                 <div className="p-4">核心结论</div>
               </div>
